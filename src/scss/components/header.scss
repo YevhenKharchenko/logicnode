@@ -1,5 +1,5 @@
 .header {
-  background: #4e6286;
+  background: #afd5f8;
   padding: 8px 0;
   position: fixed;
   width: 100%;
@@ -67,11 +67,11 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: 'Asap Condensed', sans-serif;
+    font-family: 'Barlow Condensed', sans-serif;
     font-weight: 400;
     font-size: 12px;
     line-height: 1.5;
-    color: #e9f2f8;
+    color: #1a2a38;
     opacity: 0.8;
     width: 100%;
     max-width: max-content;
@@ -113,9 +113,9 @@
 }
 
 .menu-icon {
-  stroke: #e9f2f8;
+  stroke: #1a2a38;
 }
 
 .close-icon {
-  stroke: #e9f2f8;
+  stroke: #1a2a38;
 }

@@ -2,22 +2,36 @@
   <div class="contact-section-wrapper">
     <div class="section-title-wrapper contact-title-wrapper">
       <div class="container section-title-container">
-        <svg class="star-icon" width="23" height="24">
-          <use href="./img/sprite.svg#icon-star"></use>
-        </svg>
         <h2 class="section-title contact-title">Contact</h2>
+        <picture>
+          <source
+            srcset="./img/about/title-img-desk.png"
+            media="(min-width: 1440px)"
+            width="144"
+            height="82" />
+          <source
+            srcset="./img/about/title-img-mob.png"
+            width="112"
+            height="64" />
+          <img
+            class="section-title-img"
+            src="./img/about/title-img-mob.png"
+            alt="Screenshot of the game"
+            width="112"
+            height="64"
+        /></picture>
       </div>
     </div>
     <div class="contact-bg-wrapper">
       <div class="container contact-container">
         <div class="contact-content-wrapper">
           <p class="section-subtitle contact-subtitle">
-            Ready to swallow the whole map?
+            Ready to hunt for treasure?
           </p>
-          <a href="mailto:info@schemenode.site" class="contact-email-link">
+          <a href="mailto:info@logicnode.online" class="contact-email-link">
             <svg class="email-icon" width="48" height="48">
               <use href="./img/sprite.svg#icon-email"></use></svg
-            ><span>info@schemenode.site</span></a
+            ><span>info@logicnode.online</span></a
           >
         </div>
         <picture>
@@ -25,17 +39,17 @@
             srcset="./img/contact/contact-bg-desk.jpg"
             media="(min-width: 1440px)"
             width="1440"
-            height="603" />
+            height="554" />
           <source
             srcset="./img/contact/contact-bg-mob.jpg"
             width="375"
-            height="211" />
+            height="202" />
           <img
             class="contact-bg-img"
             src="./img/contact/contact-bg-mob.jpg"
             alt="Screenshot of the game"
             width="375"
-            height="211"
+            height="202"
             loading="lazy"
         /></picture>
       </div>

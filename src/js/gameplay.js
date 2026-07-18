@@ -1,16 +1,16 @@
 import Swiper from 'swiper';
 import 'swiper/css/bundle';
 
-let featuresSwiper;
+let gameplaySwiper;
 
-featuresSwiper = new Swiper('.features-swiper-container', {
+gameplaySwiper = new Swiper('.gameplay-swiper-container', {
   direction: 'horizontal',
   loop: false,
   centeredSlides: true,
   slidesPerView: 1,
   slidesPerGroup: 1,
   initialSlide: 0,
-  spaceBetween: 12,
+  spaceBetween: 16,
   speed: 500,
   allowTouchMove: true,
   grabCursor: true,
@@ -28,7 +28,7 @@ featuresSwiper = new Swiper('.features-swiper-container', {
   on: {
     init(swiper) {
       document
-        .querySelector('.features-swiper-container')
+        .querySelector('.gameplay-swiper-container')
         .classList.add('show');
     },
   },

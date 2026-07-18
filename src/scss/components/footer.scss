@@ -1,6 +1,6 @@
 .footer {
-  background: #4e6286;
-  border-top: 1px solid #4e6286;
+  background: #afd5f8;
+  border-top: 1px solid #5b8dbd;
 
   @include media(desktop) {
   }
@@ -48,10 +48,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 128px;
+  gap: 136px;
 
   @include media(desktop) {
-    gap: 57px;
+    gap: 49px;
   }
 }
 
@@ -59,26 +59,26 @@
 }
 
 .footer-link {
-  font-family: 'Asap Condensed', sans-serif;
+  font-family: 'Barlow Condensed', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   text-decoration: underline;
   text-decoration-skip-ink: none;
-  color: #e9f2f8;
+  color: #1a2a38;
 
   @include media(desktop) {
   }
 }
 
 .footer-text {
-  font-family: 'Asap Condensed', sans-serif;
+  font-family: 'Barlow Condensed', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: -0.01em;
   text-align: center;
-  color: #e9f2f8;
+  color: #1a2a38;
 
   @include media(desktop) {
     order: 1;

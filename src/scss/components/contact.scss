@@ -33,6 +33,8 @@
 }
 
 .contact-subtitle {
+  margin-bottom: 48px;
+
   @include media(desktop) {
   }
 }
@@ -43,18 +45,17 @@
 }
 
 .contact-email-link {
-  font-family: 'Asap Condensed', sans-serif;
+  font-family: 'Barlow Condensed', sans-serif;
   font-weight: 400;
   font-size: 24px;
   line-height: 1.5;
-  color: #20242b;
+  color: #1a2a38;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 16px;
 
   @include media(desktop) {
-    font-size: 24px;
   }
 }
 
