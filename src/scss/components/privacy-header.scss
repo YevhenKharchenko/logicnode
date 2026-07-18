@@ -1,0 +1,33 @@
+.privacy-header {
+  background: #e9f2f8;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+
+  @include media(desktop) {
+  }
+}
+
+.privacy-header-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Asap Condensed', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  color: #20242b;
+  max-width: max-content;
+
+  @include media(desktop) {
+  }
+}
+
+.arrow-back-icon {
+  stroke: #20242b;
+  fill: none;
+}
